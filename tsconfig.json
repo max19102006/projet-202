@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "lib": ["ES2017", "DOM"],
+    "strict": true,
+    "outDir": "./dist",
+    "rootDir": "./src"
+  }
+}
